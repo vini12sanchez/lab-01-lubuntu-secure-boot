@@ -60,10 +60,3 @@ Este laboratório mostrou, na prática, a importância de investigar problemas d
 
 Também aprendi que o Secure Boot pode interferir no carregamento de determinados módulos ou drivers no Linux e que uma mensagem de erro pode ser uma pista importante para encontrar a causa do problema.
 
-## Próximos passos
-
-- Configurar o ambiente Linux;
-- aprofundar os estudos de redes;
-- aprender administração básica do Linux;
-- montar novos laboratórios de cibersegurança;
-- documentar cada laboratório neste repositório.
